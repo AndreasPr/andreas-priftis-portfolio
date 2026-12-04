@@ -1,0 +1,43 @@
+---
+slug: hybrid-retrieval-reranking-travel-agent
+title: Benchmarking Hybrid Retrieval and Reranking for Grounded Travel Planning
+description: How combining lexical and pgvector dense retrieval with reranking reached 84% Recall@5 across 29 labeled queries in AI Travel Agent.
+publishedAt: 2026-09-14
+readingTime: 6 min read
+topic: Applied AI · Retrieval
+status: published
+relatedProjectSlug: ai-travel-agent
+---
+
+# Why Pure Vector Search Falls Short in Travel Planning
+
+When users ask a conversational travel planner to satisfy overlapping constraints—such as neighborhood names, transit proximity, seasonal closures, and strict per-day budgets—dense vector embeddings alone often blur exact entity names with semantically similar destinations.
+
+In **AI Travel Agent**, I structured retrieval inside PostgreSQL with `pgvector` so both relational filters and vector similarity live side by side, then benchmarked **8 retrieval modes across 29 labeled queries**.
+
+## What the Evaluation Measured
+
+Rather than tuning prompts blindly, the evaluation harness tracked four concrete dimensions across every retrieval mode:
+
+- **Recall@5**: Whether the top five retrieved passages contained the ground-truth evidence required to answer the query.
+- **Agent checks**: Whether downstream planner assertions passed without violating budget or schedule constraints.
+- **Citation support**: Whether claims in the generated itinerary traced directly back to retrieved context.
+- **Latency**: End-to-end retrieval and reranking overhead under realistic query loads.
+
+## Why Hybrid Retrieval with Reranking Won
+
+Across the 8 evaluated configurations, **hybrid retrieval combined with a reranking pass achieved 84% Recall@5**.
+
+```python
+def retrieve_grounded_context(query: str, budget_cap: float, limit: int = 5):
+    dense_candidates = pgvector_search(query, top_k=24)
+    lexical_candidates = postgres_fts_search(query, top_k=24)
+    fused = reciprocal_rank_fusion(dense_candidates, lexical_candidates)
+    return rerank_candidates(query, fused, budget_cap=budget_cap)[:limit]
+```
+
+Fusing lexical matches with dense semantic candidates prevents exact place names from dropping out of the candidate pool, while the reranker scores fine-grained relevance against the user's explicit constraints before the planner drafts an itinerary.
+
+## Guardrails Beyond Retrieval
+
+Good retrieval is necessary but insufficient for reliable agent behavior. AI Travel Agent pairs hybrid retrieval with **bounded tool calls**, **itinerary validation**, **versioning**, and **explicit confirmation for user preferences** so inferred assumptions never overwrite user intent silently.

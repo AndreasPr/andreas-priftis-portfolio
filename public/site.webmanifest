@@ -1,0 +1,26 @@
+{
+  "name": "Andreas Priftis — Software Engineering Portfolio",
+  "short_name": "Andreas Priftis",
+  "description": "Andreas Priftis is a full-stack software engineer with an M.S. in Computer Science from the University of Chicago, focused on applied AI, product engineering, distributed systems, and cloud-native software.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080A",
+  "theme_color": "#08080A",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Andreas Priftis — Engineering Blog</title>
+    <link>https://andreaspriftis.com/blog</link>
+    <description>Technical notes on hybrid RAG retrieval, multi-tenant MCP architecture, and deterministic guardrails for agentic systems.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 14 Sep 2026 12:00:00 GMT</lastBuildDate>
+    <atom:link href="https://andreaspriftis.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Benchmarking Hybrid Retrieval and Reranking for Grounded Travel Planning</title>
+      <link>https://andreaspriftis.com/blog/hybrid-retrieval-reranking-travel-agent</link>
+      <guid isPermaLink="true">https://andreaspriftis.com/blog/hybrid-retrieval-reranking-travel-agent</guid>
+      <pubDate>Mon, 14 Sep 2026 12:00:00 GMT</pubDate>
+      <category>Applied AI · Retrieval</category>
+      <description>How combining lexical and pgvector dense retrieval with reranking reached 84% Recall@5 across 29 labeled queries in AI Travel Agent.</description>
+    </item>
+    <item>
+      <title>Designing Relaymark for Multi-Tenant Links, Async Abuse Triage, and MCP Agents</title>
+      <link>https://andreaspriftis.com/blog/multi-tenant-relaymark-mcp-architecture</link>
+      <guid isPermaLink="true">https://andreaspriftis.com/blog/multi-tenant-relaymark-mcp-architecture</guid>
+      <pubDate>Sat, 22 Aug 2026 12:00:00 GMT</pubDate>
+      <category>Distributed Systems · MCP</category>
+      <description>Architectural notes on combining Next.js workspaces, Python services, Redis cache fallback, Kafka workers, and an MCP server interface.</description>
+    </item>
+    <item>
+      <title>Bounded Tool Calls and Explicit Preference Confirmation in Agentic Apps</title>
+      <link>https://andreaspriftis.com/blog/bounded-agent-tool-calls-itinerary-validation</link>
+      <guid isPermaLink="true">https://andreaspriftis.com/blog/bounded-agent-tool-calls-itinerary-validation</guid>
+      <pubDate>Fri, 10 Jul 2026 12:00:00 GMT</pubDate>
+      <category>Agentic Systems · Reliability</category>
+      <description>Practical patterns for keeping conversational planners deterministic, auditable, and budget-constrained using FastAPI and PostgreSQL.</description>
+    </item>
+  </channel>
+</rss>

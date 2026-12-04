@@ -1,0 +1,47 @@
+# Andreas Priftis
+
+> Andreas Priftis is a full-stack software engineer with an M.S. in Computer Science from the University of Chicago, focused on applied AI, product engineering, distributed systems, and cloud-native software.
+
+Note: This file follows the optional llms.txt convention to summarize verified public portfolio records for Andreas Priftis. It excludes private personal information, unpublished drafts, and unverified claims.
+
+## Contact & Profiles
+- Role: Full-Stack Software Engineer | Applied AI & Product Engineering
+- Location: College Station, Texas, United States
+- Availability: Open to full-time software engineering opportunities, including remote opportunities.
+- Email: andreaspriftisdev@gmail.com
+- GitHub: https://github.com/AndreasPr
+- LinkedIn: https://www.linkedin.com/in/andreas-priftis/
+
+## Education & Graduate Coursework
+- Master of Science in Computer Science, University of Chicago (Aug 2023 – Mar 2025)
+- Bachelor of Science in Computer Science, University of Piraeus (2015 – 2019) — GPA 8.52/10 (Rank 1st) — Award of Excellence: Best Graduate Student of 2019 in the Department of Digital Systems with the highest GPA (Rank 1st, 8.52/10) — Granted by the State Scholarships Foundation - Greece.
+- [Non-Degree Coursework] Introduction to Venture Capital (Non-Degree Graduate Coursework), The University of Chicago Booth School of Business (Jan 2024 – Mar 2024)
+
+## Earned Certifications (Proctored AWS Vendor Exams)
+- AWS Certified Solutions Architect – Professional (Amazon Web Services (AWS), Feb 2023)
+- AWS Certified CloudOps Engineer – Associate (Amazon Web Services (AWS), Feb 2026–Feb 2029)
+- AWS Certified Developer – Associate (Amazon Web Services (AWS), Dec 2022)
+- AWS Certified Solutions Architect – Associate (Amazon Web Services (AWS), Jun 2021)
+
+## Principal Projects
+- [Relaymark](https://andreaspriftis.com/projects/relaymark): Multi-Tenant Link Management Platform & Agentic MCP Server Stack: Python, Next.js, PostgreSQL, Redis, Kafka, Kubernetes, MCP. Repo: https://github.com/AndreasPr/Distributed-URL-Shortener
+- [AI Travel Agent](https://andreaspriftis.com/projects/ai-travel-agent): Budget-Aware Conversational Planner with Grounded Hybrid Retrieval Stack: Python, Next.js, FastAPI, PostgreSQL, pgvector, RAG. Repo: https://github.com/AndreasPr/AI-Travel-Agent
+
+## Published Articles
+- [Benchmarking Hybrid Retrieval and Reranking for Grounded Travel Planning](https://andreaspriftis.com/blog/hybrid-retrieval-reranking-travel-agent) (2026-09-14): How combining lexical and pgvector dense retrieval with reranking reached 84% Recall@5 across 29 labeled queries in AI Travel Agent.
+- [Designing Relaymark for Multi-Tenant Links, Async Abuse Triage, and MCP Agents](https://andreaspriftis.com/blog/multi-tenant-relaymark-mcp-architecture) (2026-08-22): Architectural notes on combining Next.js workspaces, Python services, Redis cache fallback, Kafka workers, and an MCP server interface.
+- [Bounded Tool Calls and Explicit Preference Confirmation in Agentic Apps](https://andreaspriftis.com/blog/bounded-agent-tool-calls-itinerary-validation) (2026-07-10): Practical patterns for keeping conversational planners deterministic, auditable, and budget-constrained using FastAPI and PostgreSQL.
+
+## Portfolio Navigation
+- [Home](https://andreaspriftis.com/)
+- [About](https://andreaspriftis.com/about)
+- [Work & Labs](https://andreaspriftis.com/projects)
+- [Experience](https://andreaspriftis.com/experience)
+- [Certifications & Learning](https://andreaspriftis.com/certifications)
+- [Engineering Blog](https://andreaspriftis.com/blog)
+- [Public Resume](https://andreaspriftis.com/resume)
+- [Contact](https://andreaspriftis.com/contact)
+- [Links Directory](https://andreaspriftis.com/links)
+- [Complete Dossier (llms-full.txt)](https://andreaspriftis.com/llms-full.txt)
+- [Structured Portfolio JSON](https://andreaspriftis.com/portfolio.json)
+- [RSS Feed](https://andreaspriftis.com/feed.xml)

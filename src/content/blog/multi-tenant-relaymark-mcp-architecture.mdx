@@ -1,0 +1,42 @@
+---
+slug: multi-tenant-relaymark-mcp-architecture
+title: Designing Relaymark for Multi-Tenant Links, Async Abuse Triage, and MCP Agents
+description: Architectural notes on combining Next.js workspaces, Python services, Redis cache fallback, Kafka workers, and an MCP server interface.
+publishedAt: 2026-08-22
+readingTime: 7 min read
+topic: Distributed Systems · MCP
+status: published
+relatedProjectSlug: relaymark
+---
+
+# Serving Both Human Workspaces and AI Agents
+
+Modern developer platforms increasingly serve two distinct clients: human operators using web dashboards and autonomous agents operating through structured tool interfaces. **Relaymark** was designed from the start to support both through a shared multi-tenant core.
+
+## Multi-Tenant Isolation and RBAC
+
+Workspaces partition link resources, analytics streams, and moderation queues along strict tenant boundaries stored in **PostgreSQL**. Role-based access control governs who can create links, inspect workspace telemetry, or adjudicate flagged URLs.
+
+To expose the same capabilities safely to AI agents, Relaymark integrates a **Model Context Protocol (MCP)** server interface backed by identical tenant and role checks rather than bypassing application authorization.
+
+## Cache Fallback and Asynchronous Processing
+
+Redirect paths are latency-sensitive, whereas analytics aggregation and abuse classification can execute asynchronously:
+
+- **Redis cache with fallback**: Hot link lookups resolve from Redis first and fall back transparently to PostgreSQL when cache misses or degradation occur.
+- **Kafka event pipeline**: Redirect telemetry and newly submitted links flow through Kafka topics so worker consumers handle aggregation without blocking requests.
+- **LLM-assisted abuse review**: Asynchronous classification flags suspicious targets into a structured human review workflow rather than letting model predictions act unchecked.
+
+```typescript
+interface AbuseClassificationEvent {
+  workspaceId: string;
+  linkId: string;
+  targetUrl: string;
+  modelRecommendation: 'allow' | 'review' | 'block';
+  requiresHumanReview: boolean;
+}
+```
+
+## Automated Quality Across Three Surfaces
+
+Because changes to link schemas affect the **Python** backend, the **Next.js** frontend, and the **MCP** contract simultaneously, automated quality checks run across all three layers before deployment to **Kubernetes**.

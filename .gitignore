@@ -1,0 +1,131 @@
+
+# ==========================================
+# Dependencies
+# ==========================================
+node_modules/
+.pnp
+.pnp.*
+.npm/
+.pnpm-store/
+
+# ==========================================
+# Production builds
+# ==========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+*.tsbuildinfo
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets/
+.secret/
+
+# ==========================================
+# Deployment
+# ==========================================
+.vercel/
+.netlify/
+.firebase/
+
+# ==========================================
+# Cache and temporary files
+# ==========================================
+.cache/
+.vite/
+.turbo/
+.eslintcache
+.parcel-cache/
+tmp/
+temp/
+*.tmp
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# Testing and coverage
+# ==========================================
+coverage/
+.nyc_output/
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+test-results/
+blob-report/
+
+# ==========================================
+# IDE and editor settings
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Local AI development settings
+# ==========================================
+.claude/settings.local.json
+.cursor-local/
+.codex-local/
+
+# ==========================================
+# Private professional data
+# ==========================================
+/private/
+/linkedin-export/
+/raw-data/
+/imports/private/
+/Certifications 2.csv
+/Certifications.csv
+/Education.csv
+/Honors.csv
+/Projects.csv
+/Volunteering.csv
+/Skills.csv
+/Positions.csv
+*.numbers
+
+# ==========================================
+# Archives and local backups
+# ==========================================
+*.zip
+*.tar
+*.tar.gz
+*.bak
+*.backup

@@ -1,0 +1,11 @@
+export * from './types';
+export { profileData } from './profile';
+export { socialLinksData, contentConflictFlags } from './social';
+export { skillGroupsData } from './skills';
+export { experienceData, verifiedImpactChartData } from './experience';
+export { educationData } from './education';
+export { awardsData } from './awards';
+export { certificationsData } from './certifications';
+export { projectsData, getProjectBySlug } from './projects';
+export { articlesIndexData } from './articles';
+export * from './navigation';

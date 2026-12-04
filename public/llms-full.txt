@@ -1,0 +1,199 @@
+# Andreas Priftis — Complete Public Engineering Dossier
+
+> Synchronized directly from the centralized portfolio content layer. Unpublished drafts, personal telephone numbers, residential street addresses, and unverified records are intentionally omitted. Note: llms-full.txt is an optional machine-readable convention summarizing public site content.
+
+## 1. Identity & Availability
+- Name: Andreas Priftis
+- Title: Full-Stack Software Engineer | Applied AI & Product Engineering
+- Location: College Station, Texas, United States
+- Availability: Open to full-time software engineering opportunities, including remote opportunities.
+- Email: andreaspriftisdev@gmail.com
+- GitHub: https://github.com/AndreasPr
+- LinkedIn: https://www.linkedin.com/in/andreas-priftis/
+- Resume URL: https://andreaspriftis.com/resume
+
+## 2. Professional Biography
+I am a software engineer passionate about building intelligent digital products and designing systems that are reliable, scalable, and maintainable.
+My work spans full-stack development, distributed systems, cloud infrastructure, and applied AI. I enjoy taking products from an initial idea through architecture, implementation, testing, and deployment workflows.
+I hold an M.S. in Computer Science from the University of Chicago and a B.S. in Computer Science from the University of Piraeus.
+Beyond engineering, I am interested in entrepreneurship, product development, engineering leadership, mentoring, recruiting, and building high-performing teams.
+
+## 3. Core Engineering Principles
+- 01. Grounded, Verifiable AI: Design retrieval and agentic workflows with explicit preference confirmation, bounded tool calls, citation checks, and evaluation frameworks.
+- 02. End-to-End Product Ownership: Take products from initial idea through architecture, frontend implementation, typed APIs, relational data models, automated testing, and deployment workflows.
+- 03. Production Reliability & Observability: Engineer multi-tenant boundaries, distributed caching with fallback, event-driven processing, and observability with OpenTelemetry, Prometheus, and Grafana.
+
+## 4. Technical Skills
+- **Full-Stack Engineering**: Python, JavaScript, TypeScript, SQL, Go, React, Next.js, FastAPI, Flask, Tailwind CSS, REST APIs
+- **Applied AI**: LLM-powered applications, Retrieval-augmented generation, Hybrid search, Reranking, Embeddings, pgvector, Agentic systems, Tool calling, Model Context Protocol, Prompt engineering, Evaluation frameworks, AI guardrails
+- **Cloud & Distributed Systems**: AWS, Docker, Kubernetes, Terraform, PostgreSQL, Redis, Kafka, Event-driven architecture, Microservices, Distributed caching, Asynchronous processing, Infrastructure as code
+- **Engineering Quality**: System design, Software design patterns, Automated testing, pytest, Code review, CI/CD, GitHub Actions, Observability, OpenTelemetry, Prometheus, Grafana, Debugging, Performance analysis
+- **AI-Assisted Development Tools**: OpenAI Codex, Claude Code, GitHub Copilot
+
+## 5. Education & Graduate Coursework
+### Master of Science in Computer Science — University of Chicago (Aug 2023 – Mar 2025)
+- Location: Chicago, Illinois, United States
+- Focus: Major: Software Engineering
+- Coursework: Algorithms, Databases, Distributed Systems, Python Programming, Parallel Programming, Product Management, Cloud Computing, Generative AI, Applied Software Engineering
+### Bachelor of Science in Computer Science — University of Piraeus (2015 – 2019)
+- Location: Piraeus, Greece
+- Department: Department of Digital Systems
+- Focus: Major: Software & Data Systems
+- Rank & GPA: Rank 1st, GPA 8.52/10
+- Completed Courses: 42
+- Coursework: Algorithms and Complexity, Artificial Intelligence, Business Process Management, C Programming, Computer Architecture, Computer Networks, Data Structures, Database Systems Design, Digital Image Processing, Digital Innovation Management and Entrepreneurship, Discrete Mathematics, IT Project Management, Information Systems Governance, Mathematical Analysis - Linear Algebra – Statistics, Network Oriented Information Systems, Object-Oriented Programming, Operating Systems, Software Engineering & System Analysis, Web Programming
+- Bachelor Thesis: Heart Disease Prediction System by utilizing Machine Learning Algorithms
+- Achievement: Award of Excellence: Best Graduate Student of 2019 in the Department of Digital Systems with the highest GPA (Rank 1st, 8.52/10) — Granted by the State Scholarships Foundation - Greece.
+### [Non-Degree Coursework] Introduction to Venture Capital (Non-Degree Graduate Coursework) — The University of Chicago Booth School of Business (Jan 2024 – Mar 2024)
+- Location: Chicago, Illinois, United States
+- Focus: Polsky Center for Entrepreneurship and Innovation
+- Coursework: Introduction to Venture Capital: A toolkit for analyzing and financing startups
+
+## 6. Honors & Awards
+- **Best Graduate Student in 2019** (2019, Issued Jun 2021) — State Scholarships Foundation - Greece (IKY) · Department of Digital Systems, University of Piraeus: Best Graduate Student in the Department of Digital Systems at the University of Piraeus in 2019 with the highest Grade Point Average (GPA 8.52/10, Rank 1st). Formally issued in June 2021.
+- **Gold Medal at the iGEM Competition** (Nov 2023) — iGEM Foundation · iGEM Athens 2023 (Dry Lab): Awarded at the International Genetically Engineered Machine (iGEM) Competition in Paris (Nov 2–5, 2023) among 400+ teams from 66 countries in the Diagnostics / Overgraduate category for developing an early Parkinson's disease diagnostic project alongside community outreach across schools, nursing homes, and refugee centers. (https://2023.igem.wiki/athens/)
+
+## 7. Experience & Volunteering Timeline
+### Independent Software Engineering Development — Self-directed (June 2025 – Present)
+- Location: United States
+- Designed and developed full-stack software products from scratch.
+- Owned architectural decisions, frontend implementation, APIs, data models, testing, and deployment workflows.
+- Developed applications involving distributed systems, applied AI, and cloud-native engineering.
+- Principal projects: Relaymark and AI Travel Agent.
+### Lead Software Engineer — Volunteer — EMBS Student Healthcare Engineering Project (May 2024 – January 2025)
+- Location: United States
+- Context: Volunteer engineering leadership on an AI-enabled prototype
+- Led a team of six engineers developing an AI-enabled patient management prototype (volunteer engineering project).
+- Defined the technology stack and engineering workflows.
+- Established code review standards, GitHub collaboration workflows, and Jira tracking.
+- Developed practical experience in engineering leadership and team coordination.
+### Dry Lab Member — iGEM Athens — Gold Medal (December 2022 – January 2024)
+- Location: Athens, Greece
+- Context: Multidisciplinary synthetic biology & software competition team (Overgraduate · Diagnostics)
+- Built the Athens 2023 iGEM team website (2023.igem.wiki/athens) for an early Parkinson’s disease diagnostic project competing in Paris (Nov 2023) among 400+ teams from 66 countries.
+- Mentored presentation delivery and supported outreach initiatives across schools, nursing homes, and refugee centers.
+- Contributed to recruiting members for the 2024 team.
+- Participated in multidisciplinary scientific and engineering collaboration culminating in an iGEM Gold Medal.
+### Salesforce CRM Developer — Consultant — Cognity S.A. (September 2019 – April 2020)
+- Location: Athens, Greece
+- Reduced ERP–CRM data processing time by 30% through optimized SOQL queries and scheduled batch jobs.
+- Developed Apex automation for case routing supporting more than 60 customer-service agents.
+- Coordinated eight consultants across Agile sprints and aligned engineering deliverables with business requirements.
+### Software Developer — Altair Travel Agency S.A. (January 2019 – April 2019)
+- Location: Athens, Greece
+- Improved staff booking productivity by 15%.
+- Reduced application page load time by 10% through SQL and workflow optimization.
+### B2C Member — Volunteer — AIESEC (Sep 2017 – Feb 2018)
+- Location: Greece
+- Context: Non-paid student volunteer exchange engagement (EXPA)
+- Engaged youth customers (ages 18–30) across the B2C exchange funnel using AIESEC’s global exchange management platform, experience.aiesec.org (EXPA).
+- Managed prospect nurturing, follow-up, approval closing, and post-exchange re-integration to sustain advocate engagement.
+- Developed communication, presentation, marketing awareness, and initiative-taking soft skills alongside B.S. coursework.
+### Independent Stock Trader — Self-employed (January 2021 – June 2023 & June 2025 – Present)
+- Location: United States
+- Context: Non-engineering financial markets experience included for timeline completeness
+- Managed an equities portfolio using market analysis, data-driven decision-making, and risk management.
+
+## 8. Certifications & Continuous Learning
+### Earned Vendor Certifications (Amazon Web Services)
+- **AWS Certified Solutions Architect – Professional** (Amazon Web Services (AWS), Issued Feb 2023): Advanced credential validating complex multi-account cloud architecture, migration planning, fault-tolerant distributed workloads, and cost/performance governance on AWS.
+- **AWS Certified CloudOps Engineer – Associate** (Amazon Web Services (AWS), Feb 2026–Feb 2029): Operational credential covering production monitoring, alerting, automated remediation, compliance auditing, and availability engineering across AWS environments.
+- **AWS Certified Developer – Associate** (Amazon Web Services (AWS), Issued Dec 2022): Engineering credential focused on building, testing, securing, and deploying cloud-native applications, serverless APIs, caching layers, and CI/CD workflows.
+- **AWS Certified Solutions Architect – Associate** (Amazon Web Services (AWS), Issued Jun 2021): Foundational architecture credential demonstrating the ability to design secure, resilient, and cost-conscious compute, storage, and VPC networking solutions on AWS.
+
+### Imported Courses, Knowledge Badges, Workshops & Languages (LinkedIn Archive)
+- **AWS Databricks Platform Architect** [Technical Courses & Exam Prep] — Databricks (Nov 2025)
+- **Architecting Knowledge Badge Assessment** [AWS Knowledge Badges] — Amazon Web Services (AWS) (Mar 2024)
+- **Compute Knowledge Badge Assessment** [AWS Knowledge Badges] — Amazon Web Services (AWS) (Mar 2024)
+- **AWS Cloud Quest: Cloud Practitioner** [Technical Courses & Exam Prep] — Amazon Web Services (AWS) (Mar 2023)
+- **AWS Cloud Practitioner Essentials Day** [Technical Courses & Exam Prep] — Amazon Web Services (AWS) (Mar 2023)
+- **Ultimate AWS Certified Solutions Architect Professional** [Technical Courses & Exam Prep] — Udemy (Jan 2023)
+- **Java Programming Masterclass updated to Java 17** [Technical Courses & Exam Prep] — Udemy (Dec 2022)
+- **Ultimate AWS Certified Developer Associate 2022** [Technical Courses & Exam Prep] — Udemy (Apr 2022)
+- **Spring Boot Microservices** [Technical Courses & Exam Prep] — Udemy (Nov 2020)
+- **Google Digital Workshop** [Workshops, Business & Digital Marketing] — Google (Jul 2018)
+- **Online Finance Video Courses: How to Master Business Finance** [Workshops, Business & Digital Marketing] — BitDegree (Jul 2018)
+- **First Steps To Trading Success** [Workshops, Business & Digital Marketing] — Profit Point (Jul 2018)
+- **Time Management for Entrepreneurs** [Workshops, Business & Digital Marketing] — Udemy (May 2018)
+- **Business Development for tech start-ups** [Workshops, Business & Digital Marketing] — Orange Grove Athens (Mar 2018)
+- **Social Media Management Tool: Buffer** [Workshops, Business & Digital Marketing] — Udemy (Mar 2018)
+- **Tourism Marketing** [Workshops, Business & Digital Marketing] — KEAK (Dec 2017)
+- **Youth Today - Explore Your Career** [Workshops, Business & Digital Marketing] — AIESEC (Nov 2017)
+- **How to Easily Structure your Presentation for Impact** [Workshops, Business & Digital Marketing] — Udemy (Aug 2017)
+- **Google Remarketing: Learn To Retarget Your Customers** [Workshops, Business & Digital Marketing] — Udemy (Aug 2017)
+- **Intro to Python for Data Science Course** [Technical Courses & Exam Prep] — DataCamp (Jul 2017)
+- **Samsung Service Lab for mobile phones** [Workshops, Business & Digital Marketing] — INNOVATHENS Technopolis City of Athens (Jul 2017)
+- **Presentation & Communication Skills - Thinking positively** [Workshops, Business & Digital Marketing] — INNOVATHENS Technopolis City of Athens (Jun 2017)
+- **INFOCOM - Mobile Connected World** [Workshops, Business & Digital Marketing] (May 2017)
+- **Professional Development Webinar entitled Mentoring & Networking** [Workshops, Business & Digital Marketing] — Panhellenic Association of Professional Translation Graduates of the Ionian University (PEEMPIP) (Apr 2017)
+- **Hotel Tech** [Workshops, Business & Digital Marketing] — HOTELTechSystems (Feb 2017)
+- **Market Yourself-Samsung Labs** [Workshops, Business & Digital Marketing] — INNOVATHENS Technopolis City of Athens (Feb 2017)
+- **Grow Greek Tourism Online** [Workshops, Business & Digital Marketing] — Google (Dec 2016)
+- **Certificate of Proficiency in English** [Language Qualifications] — University of Michigan (Dec 2014)
+- **Certification of Competency in English** [Language Qualifications] — University of Michigan (May 2012)
+
+### Anthropic Academy (Course-Completion Tracks — Separately Approved)
+- **Claude Code in Action** (Anthropic Academy (Separately Approved · Absent from LinkedIn CSV)): Covers practical agentic coding workflows, codebase navigation, test-driven iteration loops, and constrained tool permissions. (Retained from separately approved profile records; absent from selected LinkedIn CSV export.)
+- **Introduction to Model Context Protocol** (Anthropic Academy (Separately Approved · Absent from LinkedIn CSV)): Focuses on exposing typed tools, structured schemas, and read/write authorization boundaries over the Model Context Protocol (applied directly in Relaymark). (Retained from separately approved profile records; absent from selected LinkedIn CSV export.)
+- **Building with the Claude API** (Anthropic Academy (Separately Approved · Absent from LinkedIn CSV)): Covers prompting mechanics, structured outputs, streaming tool calls, prompt evaluation, retrieval workflows, and caching (explored in AndreasPr/Claude-API). (Retained from separately approved profile records; absent from selected LinkedIn CSV export.)
+- **Claude with Amazon Bedrock** (Anthropic Academy (Separately Approved · Absent from LinkedIn CSV)): Examines calling Claude models through managed AWS Bedrock endpoints, IAM access controls, and production inference patterns. (Retained from separately approved profile records; absent from selected LinkedIn CSV export.)
+
+### Hands-On Learning
+- **Linux Administration Labs — KodeKloud** (KodeKloud · Systems Administration): Hands-on practice across process management, filesystem permissions, networking diagnostics, systemd services, and shell troubleshooting.
+- **Terraform Labs — KodeKloud** (KodeKloud · Infrastructure as Code): Practical lab exercises designing declarative infrastructure modules, managing state locking, and running static security/lint checks.
+- **Kubernetes and CKAD practice** (ckad-journey Repository · Local kind Clusters): Topic-by-topic manifest authoring covering scheduling, multi-container Pod patterns, NetworkPolicies, SecurityContexts, Helm, and Kustomize.
+- **Applied AI experiments** (AI Travel Agent · Relaymark · Claude-API): Building grounded RAG systems, hybrid search + reranking benchmarks, heuristic + LLM abuse triage, and MCP tool servers.
+- **Data Structures and Algorithms** (Core Computer Science Foundations): Continuous problem solving across trees, graphs, dynamic programming, concurrency primitives, indexing structures, and complexity analysis.
+- **System Design and Software Architecture** (Distributed Systems & Architecture Studies): Working through cache consistency, event-driven decoupling, idempotency, multi-tenancy, optimistic locking, and observability architecture.
+
+### Certifications & Learning in Progress (Not Yet Awarded)
+- **HashiCorp Terraform Associate** (HashiCorp (Separately Approved · Absent from LinkedIn CSV) · Status: In Progress): Preparing for certification while actively authoring and validating Terraform VPC, RDS, ElastiCache, and container orchestration modules across Relaymark and AI Travel Agent.
+- **Certified Kubernetes Application Developer (CKAD)** (Cloud Native Computing Foundation (CNCF) · Status: In Progress): Actively preparing for the hands-on CNCF exam covering container design, multi-container Pods, deployment strategies, observability probes, and cluster security.
+- **NVIDIA AI Infrastructure and Operations** (NVIDIA · Status: In Progress): Studying GPU infrastructure fundamentals, accelerated compute provisioning, AI workload scheduling, and operational observability.
+
+## 9. Principal Engineering Case Studies
+### Relaymark — Multi-Tenant Link Management Platform & Agentic MCP Server
+- Route: https://andreaspriftis.com/projects/relaymark
+- Repository: https://github.com/AndreasPr/Distributed-URL-Shortener
+- Public Demo: https://distributed-url-shortener-two.vercel.app/
+- Summary: Relaymark is an independently developed, API-first link management platform built to work through the real engineering challenges behind reliable distributed systems. Rather than stopping at simple URL shortening, it models multi-tenant workspaces, scoped role-based access, cache-aside redirect resolution with lifecycle enforcement, asynchronous event processing for analytics and abuse review, and a read-only-by-default Model Context Protocol (MCP) boundary for AI agents.
+- Metric — Core Capabilities: Workspaces · RBAC · Analytics (Multi-tenant isolation and role-scoped administration)
+- Metric — Agent Integration: MCP Interface (Dedicated Model Context Protocol surface for AI agents)
+- Metric — Safety & Moderation: LLM Abuse Review (LLM-assisted classification feeding an explicit review workflow)
+- Metric — Reliability & Quality: Cache Fallback + CI (Asynchronous Kafka processing and automated checks across backend, frontend, and MCP)
+
+### AI Travel Agent — Budget-Aware Conversational Planner with Grounded Hybrid Retrieval
+- Route: https://andreaspriftis.com/projects/ai-travel-agent
+- Repository: https://github.com/AndreasPr/AI-Travel-Agent
+- Public Demo: https://ai-travel-agent-black.vercel.app/
+- Summary: AI Travel Agent is an independently developed conversational trip planner focused on epistemic honesty: grounding activity suggestions in cited Wikivoyage passages, separating tool-backed quotes from unpriced activities, verifying coordinates before mapping, and subjecting retrieval and agent passes to offline evaluation.
+- Metric — Best Retrieval Accuracy: 84% Recall@5 (Hybrid retrieval with reranking on the 29-query benchmark)
+- Metric — Retrieval Modes Evaluated: 8 Modes (Comparative benchmark across retrieval and reranking strategies)
+- Metric — Evaluation Dataset: 29 Labeled Queries (Measured alongside agent checks, citation support, and latency)
+- Metric — Safety Guardrails: Bounded + Confirmed (Bounded tool calls, itinerary validation, versioning, and explicit user confirmation)
+
+## 10. Labs, Experiments & Explorations
+- **Claude API** (Applied AI · LLM Engineering Reference): Hands-on Python and Jupyter Notebook exploration (001–020) walking through Anthropic Claude API fundamentals through structured tool streaming, prompt evaluation, hybrid RAG, prompt caching, and AWS Bedrock parity. Tech: Python, Jupyter Notebook, Anthropic Claude API, BM25, Embeddings, AWS Bedrock. Repo: https://github.com/AndreasPr/Claude-API
+- **AI Banking App** (Full-Stack Fintech · Sandbox Integrations): Guided full-stack fintech application built with Next.js 14 and TypeScript integrating Plaid Link sandbox bank connections, Dwolla ACH fund transfers, Appwrite persistence, and three-tier Sentry monitoring. Tech: Next.js 14, TypeScript, Tailwind CSS, Appwrite, Plaid Link, Dwolla ACH, Sentry, Zod. Repo: https://github.com/AndreasPr/AI-Banking-App
+- **E-commerce Application** (Full-Stack Web · MERN Storefront): Early full-stack single-page storefront built with React, Redux-Saga, Express, and MongoDB featuring Google sign-in, JWT auth, Stripe/PayPal checkout flows, i18next translation, and CircleCI checks. Tech: React, Redux-Saga, Node.js, Express, MongoDB, Stripe, PayPal, CircleCI. Repo: https://github.com/AndreasPr/andreas-ecommerce
+- **CKAD Journey** (Cloud & DevOps · CNCF Kubernetes Prep): Topic-by-topic CNCF Certified Kubernetes Application Developer (CKAD) preparation repository containing hands-on YAML manifests, imperative kubectl references, Helm charts, Kustomize overlays, probes, and network policies. Tech: Kubernetes, Docker, Helm, Kustomize, YAML, kubectl. Repo: https://github.com/AndreasPr/ckad-journey
+
+## 11. Client Consulting, Web Portals & Academic Thesis Projects
+- **Salesforce - Marine Bunkers & Lubricants Consulting Company** (Dec 2019 – Mar 2020 · Professional Engagement (Cognity S.A.)): Salesforce implementation for a marine fuels & lubricants consulting client integrating SAP with Salesforce Service Cloud via automated data migration and scheduled batch processing. Tech: Salesforce Service Cloud, SAP Integration, Apex Batch Scheduler, Data Migration.
+- **Salesforce – National Insurance Company** (Nov 2019 – Feb 2020 · Professional Engagement (Cognity S.A.)): Salesforce CRM productivity engagement deriving technical user stories, custom fields, validation rules, and executive reports/dashboards. Tech: Salesforce CRM, Business Analysis, Validation Rules, Reports & Dashboards.
+- **Web Hosting Services - ziphost.gr** (Jun 2019 – Aug 2019 · Web Engineering Engagement): Official customer portal for ZipHost (shared, reseller & VPS hosting) with Plesk control panel integration, MySQL order persistence, and browser caching. Tech: PHP, JavaScript, jQuery, HTML, CSS, Bootstrap, MySQL, Plesk, Caching. URL: https://ziphost.gr/
+- **Heart Disease Prediction System** (Feb 2019 – Aug 2019 · Academic Thesis Project (University of Piraeus)): University of Piraeus Bachelor’s Thesis focused on designing, developing, and evaluating a cardiovascular disease prediction system using machine learning algorithms. Tech: Machine Learning, Cardiovascular Risk Prediction, Model Evaluation, B.S. Thesis.
+
+## 12. Published Engineering Articles
+### Benchmarking Hybrid Retrieval and Reranking for Grounded Travel Planning
+- URL: https://andreaspriftis.com/blog/hybrid-retrieval-reranking-travel-agent
+- Published: 2026-09-14 · Topic: Applied AI · Retrieval · Reading Time: 6 min read
+- Summary: How combining lexical and pgvector dense retrieval with reranking reached 84% Recall@5 across 29 labeled queries in AI Travel Agent.
+### Designing Relaymark for Multi-Tenant Links, Async Abuse Triage, and MCP Agents
+- URL: https://andreaspriftis.com/blog/multi-tenant-relaymark-mcp-architecture
+- Published: 2026-08-22 · Topic: Distributed Systems · MCP · Reading Time: 7 min read
+- Summary: Architectural notes on combining Next.js workspaces, Python services, Redis cache fallback, Kafka workers, and an MCP server interface.
+### Bounded Tool Calls and Explicit Preference Confirmation in Agentic Apps
+- URL: https://andreaspriftis.com/blog/bounded-agent-tool-calls-itinerary-validation
+- Published: 2026-07-10 · Topic: Agentic Systems · Reliability · Reading Time: 5 min read
+- Summary: Practical patterns for keeping conversational planners deterministic, auditable, and budget-constrained using FastAPI and PostgreSQL.

@@ -1,0 +1,449 @@
+{
+  "name": "Andreas Priftis",
+  "title": "Full-Stack Software Engineer | Applied AI & Product Engineering",
+  "location": "College Station, Texas, United States",
+  "availability": "Open to full-time software engineering opportunities, including remote opportunities.",
+  "contact": {
+    "email": "andreaspriftisdev@gmail.com",
+    "github": "https://github.com/AndreasPr",
+    "linkedin": "https://www.linkedin.com/in/andreas-priftis/"
+  },
+  "education": [
+    {
+      "entryType": "degree",
+      "institution": "University of Chicago",
+      "degree": "Master of Science in Computer Science",
+      "period": "Aug 2023 – Mar 2025",
+      "programFocus": "Major: Software Engineering",
+      "coursework": [
+        "Algorithms",
+        "Databases",
+        "Distributed Systems",
+        "Python Programming",
+        "Parallel Programming",
+        "Product Management",
+        "Cloud Computing",
+        "Generative AI",
+        "Applied Software Engineering"
+      ]
+    },
+    {
+      "entryType": "degree",
+      "institution": "University of Piraeus",
+      "degree": "Bachelor of Science in Computer Science",
+      "period": "2015 – 2019",
+      "department": "Department of Digital Systems",
+      "programFocus": "Major: Software & Data Systems",
+      "rank": "1st",
+      "gpa": "8.52/10",
+      "completedCoursesCount": 42,
+      "thesisTitle": "Heart Disease Prediction System by utilizing Machine Learning Algorithms",
+      "coursework": [
+        "Algorithms and Complexity",
+        "Artificial Intelligence",
+        "Business Process Management",
+        "C Programming",
+        "Computer Architecture",
+        "Computer Networks",
+        "Data Structures",
+        "Database Systems Design",
+        "Digital Image Processing",
+        "Digital Innovation Management and Entrepreneurship",
+        "Discrete Mathematics",
+        "IT Project Management",
+        "Information Systems Governance",
+        "Mathematical Analysis - Linear Algebra – Statistics",
+        "Network Oriented Information Systems",
+        "Object-Oriented Programming",
+        "Operating Systems",
+        "Software Engineering & System Analysis",
+        "Web Programming"
+      ],
+      "achievement": "Award of Excellence: Best Graduate Student of 2019 in the Department of Digital Systems with the highest GPA (Rank 1st, 8.52/10) — Granted by the State Scholarships Foundation - Greece."
+    },
+    {
+      "entryType": "coursework",
+      "institution": "The University of Chicago Booth School of Business",
+      "degree": "Introduction to Venture Capital (Non-Degree Graduate Coursework)",
+      "period": "Jan 2024 – Mar 2024",
+      "programFocus": "Polsky Center for Entrepreneurship and Innovation",
+      "coursework": [
+        "Introduction to Venture Capital: A toolkit for analyzing and financing startups"
+      ]
+    }
+  ],
+  "honors": [
+    {
+      "title": "Best Graduate Student in 2019",
+      "issuer": "State Scholarships Foundation - Greece (IKY) · Department of Digital Systems, University of Piraeus",
+      "yearOrPeriod": "2019",
+      "issuedOn": "Jun 2021",
+      "context": "Best Graduate Student in the Department of Digital Systems at the University of Piraeus in 2019 with the highest Grade Point Average (GPA 8.52/10, Rank 1st). Formally issued in June 2021."
+    },
+    {
+      "title": "Gold Medal at the iGEM Competition",
+      "issuer": "iGEM Foundation · iGEM Athens 2023 (Dry Lab)",
+      "yearOrPeriod": "Nov 2023",
+      "issuedOn": "Nov 2023",
+      "externalUrl": "https://2023.igem.wiki/athens/",
+      "context": "Awarded at the International Genetically Engineered Machine (iGEM) Competition in Paris (Nov 2–5, 2023) among 400+ teams from 66 countries in the Diagnostics / Overgraduate category for developing an early Parkinson's disease diagnostic project alongside community outreach across schools, nursing homes, and refugee centers."
+    }
+  ],
+  "volunteering": [
+    {
+      "role": "Lead Software Engineer — Volunteer",
+      "organization": "EMBS Student Healthcare Engineering Project",
+      "period": "May 2024 – January 2025",
+      "bullets": [
+        "Led a team of six engineers developing an AI-enabled patient management prototype (volunteer engineering project).",
+        "Defined the technology stack and engineering workflows.",
+        "Established code review standards, GitHub collaboration workflows, and Jira tracking.",
+        "Developed practical experience in engineering leadership and team coordination."
+      ]
+    },
+    {
+      "role": "Dry Lab Member",
+      "organization": "iGEM Athens — Gold Medal",
+      "period": "December 2022 – January 2024",
+      "bullets": [
+        "Built the Athens 2023 iGEM team website (2023.igem.wiki/athens) for an early Parkinson’s disease diagnostic project competing in Paris (Nov 2023) among 400+ teams from 66 countries.",
+        "Mentored presentation delivery and supported outreach initiatives across schools, nursing homes, and refugee centers.",
+        "Contributed to recruiting members for the 2024 team.",
+        "Participated in multidisciplinary scientific and engineering collaboration culminating in an iGEM Gold Medal."
+      ]
+    },
+    {
+      "role": "B2C Member — Volunteer",
+      "organization": "AIESEC",
+      "period": "Sep 2017 – Feb 2018",
+      "bullets": [
+        "Engaged youth customers (ages 18–30) across the B2C exchange funnel using AIESEC’s global exchange management platform, experience.aiesec.org (EXPA).",
+        "Managed prospect nurturing, follow-up, approval closing, and post-exchange re-integration to sustain advocate engagement.",
+        "Developed communication, presentation, marketing awareness, and initiative-taking soft skills alongside B.S. coursework."
+      ]
+    }
+  ],
+  "certifications": {
+    "earned": [
+      {
+        "title": "AWS Certified Solutions Architect – Professional",
+        "issuer": "Amazon Web Services (AWS)",
+        "startedOn": "Feb 2023"
+      },
+      {
+        "title": "AWS Certified CloudOps Engineer – Associate",
+        "issuer": "Amazon Web Services (AWS)",
+        "startedOn": "Feb 2026",
+        "finishedOn": "Feb 2029"
+      },
+      {
+        "title": "AWS Certified Developer – Associate",
+        "issuer": "Amazon Web Services (AWS)",
+        "startedOn": "Dec 2022"
+      },
+      {
+        "title": "AWS Certified Solutions Architect – Associate",
+        "issuer": "Amazon Web Services (AWS)",
+        "startedOn": "Jun 2021"
+      }
+    ],
+    "importedCoursesBadgesAndWorkshops": [
+      {
+        "name": "AWS Databricks Platform Architect",
+        "issuer": "Databricks",
+        "startedOn": "Nov 2025",
+        "category": "Technical Courses & Exam Prep"
+      },
+      {
+        "name": "Architecting Knowledge Badge Assessment",
+        "issuer": "Amazon Web Services (AWS)",
+        "startedOn": "Mar 2024",
+        "category": "AWS Knowledge Badges"
+      },
+      {
+        "name": "Compute Knowledge Badge Assessment",
+        "issuer": "Amazon Web Services (AWS)",
+        "startedOn": "Mar 2024",
+        "category": "AWS Knowledge Badges"
+      },
+      {
+        "name": "AWS Cloud Quest: Cloud Practitioner",
+        "issuer": "Amazon Web Services (AWS)",
+        "startedOn": "Mar 2023",
+        "category": "Technical Courses & Exam Prep"
+      },
+      {
+        "name": "AWS Cloud Practitioner Essentials Day",
+        "issuer": "Amazon Web Services (AWS)",
+        "startedOn": "Mar 2023",
+        "category": "Technical Courses & Exam Prep"
+      },
+      {
+        "name": "Ultimate AWS Certified Solutions Architect Professional",
+        "issuer": "Udemy",
+        "startedOn": "Jan 2023",
+        "category": "Technical Courses & Exam Prep"
+      },
+      {
+        "name": "Java Programming Masterclass updated to Java 17",
+        "issuer": "Udemy",
+        "startedOn": "Dec 2022",
+        "category": "Technical Courses & Exam Prep"
+      },
+      {
+        "name": "Ultimate AWS Certified Developer Associate 2022",
+        "issuer": "Udemy",
+        "startedOn": "Apr 2022",
+        "category": "Technical Courses & Exam Prep"
+      },
+      {
+        "name": "Spring Boot Microservices",
+        "issuer": "Udemy",
+        "startedOn": "Nov 2020",
+        "category": "Technical Courses & Exam Prep"
+      },
+      {
+        "name": "Google Digital Workshop",
+        "issuer": "Google",
+        "startedOn": "Jul 2018",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Online Finance Video Courses: How to Master Business Finance",
+        "issuer": "BitDegree",
+        "startedOn": "Jul 2018",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "First Steps To Trading Success",
+        "issuer": "Profit Point",
+        "startedOn": "Jul 2018",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Time Management for Entrepreneurs",
+        "issuer": "Udemy",
+        "startedOn": "May 2018",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Business Development for tech start-ups",
+        "issuer": "Orange Grove Athens",
+        "startedOn": "Mar 2018",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Social Media Management Tool: Buffer",
+        "issuer": "Udemy",
+        "startedOn": "Mar 2018",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Tourism Marketing",
+        "issuer": "KEAK",
+        "startedOn": "Dec 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Youth Today - Explore Your Career",
+        "issuer": "AIESEC",
+        "startedOn": "Nov 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "How to Easily Structure your Presentation for Impact",
+        "issuer": "Udemy",
+        "startedOn": "Aug 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Google Remarketing: Learn To Retarget Your Customers",
+        "issuer": "Udemy",
+        "startedOn": "Aug 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Intro to Python for Data Science Course",
+        "issuer": "DataCamp",
+        "startedOn": "Jul 2017",
+        "category": "Technical Courses & Exam Prep"
+      },
+      {
+        "name": "Samsung Service Lab for mobile phones",
+        "issuer": "INNOVATHENS Technopolis City of Athens",
+        "startedOn": "Jul 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Presentation & Communication Skills - Thinking positively",
+        "issuer": "INNOVATHENS Technopolis City of Athens",
+        "startedOn": "Jun 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "INFOCOM - Mobile Connected World",
+        "startedOn": "May 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Professional Development Webinar entitled Mentoring & Networking",
+        "issuer": "Panhellenic Association of Professional Translation Graduates of the Ionian University (PEEMPIP)",
+        "startedOn": "Apr 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Hotel Tech",
+        "issuer": "HOTELTechSystems",
+        "startedOn": "Feb 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Market Yourself-Samsung Labs",
+        "issuer": "INNOVATHENS Technopolis City of Athens",
+        "startedOn": "Feb 2017",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Grow Greek Tourism Online",
+        "issuer": "Google",
+        "startedOn": "Dec 2016",
+        "category": "Workshops, Business & Digital Marketing"
+      },
+      {
+        "name": "Certificate of Proficiency in English",
+        "issuer": "University of Michigan",
+        "startedOn": "Dec 2014",
+        "category": "Language Qualifications"
+      },
+      {
+        "name": "Certification of Competency in English",
+        "issuer": "University of Michigan",
+        "startedOn": "May 2012",
+        "category": "Language Qualifications"
+      }
+    ],
+    "anthropicAcademyCourseTracks": [
+      "Claude Code in Action",
+      "Introduction to Model Context Protocol",
+      "Building with the Claude API",
+      "Claude with Amazon Bedrock"
+    ],
+    "inProgress": [
+      "HashiCorp Terraform Associate",
+      "Certified Kubernetes Application Developer (CKAD)",
+      "NVIDIA AI Infrastructure and Operations"
+    ]
+  },
+  "projects": [
+    {
+      "slug": "relaymark",
+      "name": "Relaymark",
+      "route": "https://andreaspriftis.com/projects/relaymark",
+      "repository": "https://github.com/AndreasPr/Distributed-URL-Shortener",
+      "demoUrl": "https://distributed-url-shortener-two.vercel.app/",
+      "stack": [
+        "Python",
+        "Next.js",
+        "PostgreSQL",
+        "Redis",
+        "Kafka",
+        "Kubernetes",
+        "MCP"
+      ]
+    },
+    {
+      "slug": "ai-travel-agent",
+      "name": "AI Travel Agent",
+      "route": "https://andreaspriftis.com/projects/ai-travel-agent",
+      "repository": "https://github.com/AndreasPr/AI-Travel-Agent",
+      "demoUrl": "https://ai-travel-agent-black.vercel.app/",
+      "stack": [
+        "Python",
+        "Next.js",
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "RAG"
+      ]
+    }
+  ],
+  "additionalProjects": [
+    {
+      "id": "salesforce-marine-bunkers",
+      "title": "Salesforce - Marine Bunkers & Lubricants Consulting Company",
+      "provenance": "Professional Engagement (Cognity S.A.)",
+      "period": "Dec 2019 – Mar 2020",
+      "technologies": [
+        "Salesforce Service Cloud",
+        "SAP Integration",
+        "Apex Batch Scheduler",
+        "Data Migration"
+      ]
+    },
+    {
+      "id": "salesforce-national-insurance",
+      "title": "Salesforce – National Insurance Company",
+      "provenance": "Professional Engagement (Cognity S.A.)",
+      "period": "Nov 2019 – Feb 2020",
+      "technologies": [
+        "Salesforce CRM",
+        "Business Analysis",
+        "Validation Rules",
+        "Reports & Dashboards"
+      ]
+    },
+    {
+      "id": "ziphost-web-hosting",
+      "title": "Web Hosting Services - ziphost.gr",
+      "provenance": "Web Engineering Engagement",
+      "period": "Jun 2019 – Aug 2019",
+      "technologies": [
+        "PHP",
+        "JavaScript",
+        "jQuery",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "MySQL",
+        "Plesk",
+        "Caching"
+      ],
+      "url": "https://ziphost.gr/"
+    },
+    {
+      "id": "heart-disease-prediction-system",
+      "title": "Heart Disease Prediction System",
+      "provenance": "Academic Thesis Project (University of Piraeus)",
+      "period": "Feb 2019 – Aug 2019",
+      "technologies": [
+        "Machine Learning",
+        "Cardiovascular Risk Prediction",
+        "Model Evaluation",
+        "B.S. Thesis"
+      ]
+    }
+  ],
+  "publishedArticles": [
+    {
+      "slug": "hybrid-retrieval-reranking-travel-agent",
+      "title": "Benchmarking Hybrid Retrieval and Reranking for Grounded Travel Planning",
+      "publishedAt": "2026-09-14",
+      "topic": "Applied AI · Retrieval",
+      "url": "https://andreaspriftis.com/blog/hybrid-retrieval-reranking-travel-agent"
+    },
+    {
+      "slug": "multi-tenant-relaymark-mcp-architecture",
+      "title": "Designing Relaymark for Multi-Tenant Links, Async Abuse Triage, and MCP Agents",
+      "publishedAt": "2026-08-22",
+      "topic": "Distributed Systems · MCP",
+      "url": "https://andreaspriftis.com/blog/multi-tenant-relaymark-mcp-architecture"
+    },
+    {
+      "slug": "bounded-agent-tool-calls-itinerary-validation",
+      "title": "Bounded Tool Calls and Explicit Preference Confirmation in Agentic Apps",
+      "publishedAt": "2026-07-10",
+      "topic": "Agentic Systems · Reliability",
+      "url": "https://andreaspriftis.com/blog/bounded-agent-tool-calls-itinerary-validation"
+    }
+  ]
+}

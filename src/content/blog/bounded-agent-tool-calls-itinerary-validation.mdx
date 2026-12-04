@@ -1,0 +1,25 @@
+---
+slug: bounded-agent-tool-calls-itinerary-validation
+title: Bounded Tool Calls and Explicit Preference Confirmation in Agentic Apps
+description: Practical patterns for keeping conversational planners deterministic, auditable, and budget-constrained using FastAPI and PostgreSQL.
+publishedAt: 2026-07-10
+readingTime: 5 min read
+topic: Agentic Systems · Reliability
+status: published
+relatedProjectSlug: ai-travel-agent
+---
+
+# Controlling Agent Loops Before Production
+
+Unbounded tool-calling loops turn minor ambiguity into spiraling latency, unpredictable API usage, and brittle user experiences. In **AI Travel Agent**, reliability comes from treating the language model as a constrained planner inside a deterministic **FastAPI** runtime.
+
+## Four Structural Guardrails
+
+1. **Bounded tool calls**: Every conversational turn enforces a hard ceiling on tool invocations, preventing recursive search retries when evidence is already sufficient or unavailable.
+2. **Explicit preference confirmation**: When the planner infers a preference—such as pacing, lodging tier, or dietary constraints—it surfaces a confirmation step before locking the change into the active itinerary.
+3. **Itinerary validation**: Generated schedules pass deterministic checks for budget bounds, time-window consistency, and citation coverage prior to display.
+4. **Versioned state in PostgreSQL**: Revisions are stored as discrete itinerary versions rather than destructive overwrites, allowing clean comparisons and rollbacks.
+
+## Designing for Auditability
+
+By anchoring agent state in relational tables and keeping tool calls bounded, failures become inspectable engineering events rather than opaque prompt mysteries. Users gain predictable control over their travel budget, and developers gain reproducible evaluation traces.
