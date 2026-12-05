@@ -1,4 +1,5 @@
 import { Suspense, lazy } from 'react';
+import { Analytics } from "@vercel/analytics/react";
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
 import { PageShell } from '@/src/components/layout/PageShell';
 import { Container } from '@/src/components/ui/Container';
@@ -84,6 +85,7 @@ function NotFoundPage() {
 export default function App() {
   return (
     <BrowserRouter>
+      <Analytics />
       <PageShell>
         <Suspense fallback={<RouteLoadingFallback />}>
           <Routes>
