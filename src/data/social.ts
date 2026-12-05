@@ -30,13 +30,6 @@ export const socialLinksData: SocialLinkItem[] = [
  */
 export const contentConflictFlags: ContentConflictFlag[] = [
   {
-    field: 'Name spelling',
-    authoritativeValue: 'Andreas Priftis',
-    conflictingCvValue: 'ANDREAS PRIFTI (CV header)',
-    resolution:
-      'Using "Andreas Priftis" as specified in the authoritative profile brief; CV header omits the trailing "s".',
-  },
-  {
     field: 'LinkedIn profile URL',
     authoritativeValue: 'https://www.linkedin.com/in/andreas-priftis/',
     conflictingCvValue: 'https://www.linkedin.com/in/andreas-priftis-650779139/ (embedded PDF link)',
